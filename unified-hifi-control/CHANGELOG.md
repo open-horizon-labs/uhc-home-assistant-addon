@@ -1,5 +1,26 @@
 # Changelog
 
+## 4.1.1
+
+Covers UHC 4.0.1, 4.0.2, 4.1.0 and 4.1.1; the add-on was last pinned to 4.0.0.
+
+- **Direct Roon connection (optional).** Connect to a Roon Server without
+  approving the extension first. Read-only unless you also enable edits in
+  Settings → Capabilities.
+- **Listening history.** Recall the last 28 days of plays across providers,
+  and import Roon history for one profile from Settings → Capabilities.
+- **Favorites, Listen Later, library, albums, artists, playlists and queue**
+  are available over MCP and HTTP, with exact playback references for Roon and
+  LMS.
+- **Queue handoffs** between Roon zones, and move, copy or swap between LMS
+  rooms.
+- **MCP settings administration (alpha, off by default).**
+- Roon play and queue requests no longer report a failure after Roon has
+  already acted (4.1.1).
+- HiPhi Frame artwork uses a measured six-color palette with dithering, and
+  supported firmware can crop circular artwork around faces (4.0.1, 4.0.2).
+- Pin both amd64 and aarch64 to the published UHC 4.1.1 image.
+
 ## 4.0.0
 
 - Update both amd64 and aarch64 installations to the published stable UHC
