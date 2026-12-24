@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.1.2
+
+- Fix HiPhi DJ and MCP clients failing to queue Roon music with the native connection on. An ordinary search result now plays or queues even when catalog fields are sent with it, and refused requests say which field to correct (open-horizon-labs/unified-hifi-control#998).
+- HiPhi DJ for Linux uses the right kind of Roon search result when filling a queue, and knows the Roon profiles on a remote bridge (open-horizon-labs/unified-hifi-control#998).
+
+- Pin both amd64 and aarch64 to the published UHC 4.1.2 image.
+
 ## 4.1.1
 
 Covers UHC 4.0.1, 4.0.2, 4.1.0 and 4.1.1; the add-on was last pinned to 4.0.0.
