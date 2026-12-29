@@ -1,5 +1,38 @@
 # Changelog
 
+## 4.2.0
+
+### Ask your DJ to stop the music at bedtime
+
+Try “Stop the bedroom music in 30 minutes” or “Crossfade tracks in the kitchen by five seconds.” HiPhi DJ for Linux and other compatible assistants (MCP) can now check and change these settings in Roon and Lyrion Music Server (LMS) rooms. The player runs the sleep timer, so you can close the DJ app. You can also ask to cancel the timer or turn crossfade off.
+
+- **Roon:** Use the direct connection. Crossfade goes up to 30 seconds and requires write permission to change.
+- **Lyrion:** Crossfade goes up to 10 seconds on supported players and applies to the whole sync group. A sleep timer stops and powers off the selected player, which can affect synced rooms.
+
+### Find music you haven’t heard lately
+
+Ask for “jazz albums from the 1970s I haven’t played in 90 days” on direct Roon, or “FLAC tracks I’ve played at most twice” on LMS. Your assistant can see which filters and sorting options each room supports, then play or queue a match. Roon uses your profile’s listening history. LMS shares play statistics across the server and needs them enabled for play counts. If an LMS search is too broad, UHC asks you to narrow it rather than quietly skipping a filter.
+
+### Browse and edit your Roon queue more safely
+
+With a direct Roon connection, browsing large libraries keeps less unused data in memory. You can still queue a result from an earlier page. If Roon stops responding during a queue change, UHC tells your assistant when the change might already have happened. **Check the queue before trying again** so you don’t add a track twice or remove the wrong one.
+
+### Reconnect HiPhi Cloud without starting over
+
+If you removed your bridge, open **Settings → Connect HiPhi Cloud → Reset Cloud pairing…**. Pair again with a fresh enrollment file, then reconnect your Garmin watch. Your local players and settings stay intact. A new pairing tries to connect right away instead of waiting out the old connection’s retry delay. Repeated resets and traffic limits can still delay another attempt.
+
+Settings now distinguishes revoked access from an ordinary outage. If you see **Paired · offline** during an outage, let UHC reconnect. If Cloud rejects the pairing, check the clock on the machine running UHC first.
+
+### Upgrading from 4.1.2
+
+- **Home Assistant:** Update the Unified Hi-Fi Control add-on to 4.2.0. The separate HACS integration hasn’t changed. You don’t need to recreate your entities.
+- **QNAP:** Update in place through App Center. If UHC said the service managed a pairing you created in Settings, reload Settings after updating. You can now reset that pairing even after a restart. Don’t uninstall UHC or delete its configuration.
+- **Security and reliability:** We updated libraries used by UHC and the optional Node.js bridge, including fixes for cookie handling and Windows command execution.
+
+[All changes since 4.1.2](https://github.com/open-horizon-labs/unified-hifi-control/compare/v4.1.2...v4.2.0)
+
+- Pin both amd64 and aarch64 to the published UHC 4.2.0 image.
+
 ## 4.1.2
 
 - Fix HiPhi DJ and MCP clients failing to queue Roon music with the native connection on. An ordinary search result now plays or queues even when catalog fields are sent with it, and refused requests say which field to correct (open-horizon-labs/unified-hifi-control#998).
